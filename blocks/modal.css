@@ -1,0 +1,41 @@
+.modal {
+  visibility: hidden;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  opacity: 0;
+  transition:
+    visibility 0s linear 0.1s,
+    opacity 0.1s linear;
+}
+
+.modal_is-opened {
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
+}
+
+.modal__container {
+  background-color: #fff;
+  max-width: 300px;
+  border-radius: 10px;
+  border: solid 1px #000;
+  padding: 15px 0;
+}
+
+.modal__scan-img {
+  border-radius: 50%;
+  width: 100%;
+}
+
+.modal__close-btn {
+  display: block;
+  margin: 0 10px 0 auto;
+}

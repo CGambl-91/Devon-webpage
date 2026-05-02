@@ -1,0 +1,22 @@
+.projects {
+  padding: 20px;
+}
+
+.projects__title {
+  text-align: center;
+}
+
+.projects__thesis {
+  text-align: center;
+}
+
+.projects__thesis-title {
+  text-align: center;
+}
+
+.projects__thesis-cover-img {
+  display: block;
+  border: 1px solid #000;
+  border-radius: 10px;
+  margin: 0 auto;
+}
